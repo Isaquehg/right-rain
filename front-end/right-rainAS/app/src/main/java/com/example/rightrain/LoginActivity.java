@@ -24,7 +24,7 @@ import org.json.JSONObject;
 
 public class LoginActivity extends AppCompatActivity {
     private ProgressBar loadingPB;
-    public String ip = "http://3.21.168.204:8000";
+    public String ip = "http://<YOUR_API_HOST>:8000";
     private String name = "null";
     private String user_key = "null";
     private String u_id = "null";
